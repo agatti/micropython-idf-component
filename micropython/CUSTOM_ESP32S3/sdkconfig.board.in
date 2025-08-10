@@ -1,0 +1,17 @@
+# This has to be here unless you explicitly disable the custom partition
+# configuration elsewhere.
+#
+# By the time the build system evaluates the final configuration settings set
+# it's already too late to override the partition file name from the component's
+# build script.  The partition file can be changed to something else, but unless
+# you want ROMFS, OTA, or a combination of those two, you can just leave this as
+# it is and it will (hopefully) just work.
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="@MPY_ESP32_ROOT@/partitions-4MiBplus.csv"
+
+# Everything else is up for grabs, configure to your heart's content!
+
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=n
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=n
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
