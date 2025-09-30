@@ -1,14 +1,1 @@
-## IDF Component Manager Manifest File
-dependencies:
-  espressif/mdns: "~1.1.0"
-  espressif/esp_tinyusb:
-    version: "~1.0.0"
-    rules:
-      - if: "target in [esp32s2, esp32s3]"
-  espressif/lan867x:
-    version: "~1.0.0"
-    rules:
-      - if: "target == esp32"
-      - if: "idf_version >=5.3"
-idf:
-  version: ">=5.2.0"
+micropython/ports/esp32/main/idf_component.yml
