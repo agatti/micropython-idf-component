@@ -4,7 +4,6 @@ set(SDKCONFIG_DEFAULTS
     # MicroPython's "/ports/esp32" directory you have to use ${MPY_ESP32_ROOT}
     # instead.
     ${MPY_ESP32_ROOT}/boards/sdkconfig.base
-    ${MPY_ESP32_ROOT}/boards/sdkconfig.usb
     ${MPY_ESP32_ROOT}/boards/sdkconfig.ble
     ${MPY_ESP32_ROOT}/boards/sdkconfig.240mhz
     ${MPY_ESP32_ROOT}/boards/sdkconfig.spiram_sx
