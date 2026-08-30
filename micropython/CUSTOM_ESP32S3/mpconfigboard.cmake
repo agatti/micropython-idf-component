@@ -6,7 +6,6 @@ set(SDKCONFIG_DEFAULTS
     ${MPY_ESP32_ROOT}/boards/sdkconfig.base
     ${MPY_ESP32_ROOT}/boards/sdkconfig.ble
     ${MPY_ESP32_ROOT}/boards/sdkconfig.240mhz
-    ${MPY_ESP32_ROOT}/boards/sdkconfig.spiram_sx
     ${MPY_ESP32_ROOT}/boards/sdkconfig.spiram_oct
     
     # This should be the last entry in the list - leave the name as it is.

@@ -1,6 +1,6 @@
 # Sample ESP-IDF integration using MicroPython as a custom component
 
-This repository contains an example showing how to integrate [MicroPython](https://github.com/micropython/micropython) 1.28.0 as an [ESP-IDF](https://github.com/espressif/esp-idf) component.
+This repository contains an example showing how to integrate [MicroPython](https://github.com/micropython/micropython) 1.29.0 as an [ESP-IDF](https://github.com/espressif/esp-idf) component.
 
 From MicroPython's version 1.26.0 it is now possible to wrap it as an ESP-IDF component without performing any changes to its repository.  All the necessary changes to make it happen have been upstreamed after the 1.25.0 release.
 
